@@ -11,6 +11,7 @@ CONTRIBUTING.md
 LICENSE
 README.md
 SECURITY.md
+docs/how-it-works.md
 plugins/coddy-skills-ru/skills/a11y/SKILL.md
 plugins/coddy-skills-ru/skills/a11y/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/accessibility-engineering/SKILL.md
