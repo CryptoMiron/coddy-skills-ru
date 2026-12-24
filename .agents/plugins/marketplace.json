@@ -1,0 +1,14 @@
+{
+  "name": "coddy-skills-ru",
+  "owner": {
+    "name": "CryptoMiron"
+  },
+  "plugins": [
+    {
+      "name": "coddy-skills-ru",
+      "version": "1.0.0-rc.2",
+      "source": "./plugins/coddy-skills-ru",
+      "description": "26 инженерных навыков и 10 команд для Coddy на русском языке"
+    }
+  ]
+}

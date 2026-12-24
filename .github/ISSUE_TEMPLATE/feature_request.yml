@@ -1,0 +1,15 @@
+name: Предложение
+description: Улучшение навыка, документации или установки
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу сейчас сложно решить?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Пример запроса и желаемого результата без приватных данных
+    validations:
+      required: true
