@@ -5,6 +5,7 @@
 .github/PULL_REQUEST_TEMPLATE.md
 .github/check.rb
 .github/package-files.txt
+.github/social-preview.png
 .github/workflows/validate.yml
 CHANGELOG.md
 CONTRIBUTING.md
@@ -18,6 +19,9 @@ plugins/coddy-skills-ru/skills/accessibility-engineering/SKILL.md
 plugins/coddy-skills-ru/skills/accessibility-engineering/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/accessibility-engineering/references/shared/accessibility-checklist.md
 plugins/coddy-skills-ru/skills/accessibility-engineering/scripts/audit-a11y.sh
+plugins/coddy-skills-ru/skills/adapt-skill/SKILL.md
+plugins/coddy-skills-ru/skills/adapt-skill/references/LICENSE.txt
+plugins/coddy-skills-ru/skills/adapt-skill/references/validation.md
 plugins/coddy-skills-ru/skills/api-and-interface-design/SKILL.md
 plugins/coddy-skills-ru/skills/api-and-interface-design/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/browser-testing-with-devtools/SKILL.md
@@ -82,6 +86,8 @@ plugins/coddy-skills-ru/skills/plan-tasks/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/planning-and-task-breakdown/SKILL.md
 plugins/coddy-skills-ru/skills/planning-and-task-breakdown/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/planning-and-task-breakdown/references/shared/definition-of-done.md
+plugins/coddy-skills-ru/skills/retro/SKILL.md
+plugins/coddy-skills-ru/skills/retro/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/review/SKILL.md
 plugins/coddy-skills-ru/skills/review/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/security-and-hardening/SKILL.md
@@ -118,6 +124,9 @@ plugins/coddy-skills-ru/skills/using-agent-skills/references/coddy-skills-ru-age
 plugins/coddy-skills-ru/skills/using-agent-skills/references/coddy-skills-ru-agents/security-auditor.md
 plugins/coddy-skills-ru/skills/using-agent-skills/references/coddy-skills-ru-agents/test-engineer.md
 plugins/coddy-skills-ru/skills/using-agent-skills/references/coddy-skills-ru-agents/web-performance-auditor.md
+plugins/coddy-skills-ru/skills/using-agent-skills/references/config/AGENTS.md.example
 plugins/coddy-skills-ru/skills/using-agent-skills/references/shared/definition-of-done.md
 plugins/coddy-skills-ru/skills/webperf/SKILL.md
 plugins/coddy-skills-ru/skills/webperf/references/LICENSE.txt
+plugins/coddy-skills-ru/skills/writing-for-agents/SKILL.md
+plugins/coddy-skills-ru/skills/writing-for-agents/references/LICENSE.txt

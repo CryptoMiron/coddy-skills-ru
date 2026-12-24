@@ -6,9 +6,9 @@
   "plugins": [
     {
       "name": "coddy-skills-ru",
-      "version": "1.0.0-rc.2",
+      "version": "1.0.0-rc.3",
       "source": "./plugins/coddy-skills-ru",
-      "description": "26 инженерных навыков и 10 команд для Coddy на русском языке"
+      "description": "29 навыков, 10 команд, 5 субагентов и профиль инструкций для Coddy на русском языке"
     }
   ]
 }

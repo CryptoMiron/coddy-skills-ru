@@ -28,12 +28,20 @@ if ENV['GITHUB_REF_TYPE'] == 'tag'
 end
 
 license = File.read('LICENSE')
-original = license.sub("Copyright (c) 2026 Coddy Skills RU contributors\n", '')
-abort 'Текст MIT изменён' unless Digest::SHA256.hexdigest(original) == '6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7'
+notices = "Copyright (c) 2026 Matt Pocock\nCopyright (c) 2026 Coddy Skills RU contributors\n"
+abort 'Уведомления MIT' unless license.include?(notices)
+abort 'Текст MIT изменён' unless Digest::SHA256.hexdigest(license.sub(notices, '')) == '6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7'
 readme = File.read('README.md')
 abort 'Версия README' unless readme.include?("`#{version}`")
 entries = Dir.glob("#{base}/*/SKILL.md")
-abort 'Ожидалось 36 навыков и команд' unless entries.size == 36
+abort 'Ожидалось 39 навыков и команд' unless entries.size == 39
+profile = File.read("#{base}/using-agent-skills/references/config/AGENTS.md.example")
+abort 'Проверьте AGENTS.md.example и README' unless profile.include?('using-agent-skills') &&
+                                              readme.include?("```markdown\n#{profile}```")
+%w[retro writing-for-agents adapt-skill].each do |name|
+  abort "Нет навыка: #{name}" unless entries.include?("#{base}/#{name}/SKILL.md")
+end
+abort 'Нет справки adapt-skill' unless File.file?("#{base}/adapt-skill/references/validation.md")
 entries.each do |path|
   dir = File.dirname(path)
   header = File.read(path).match(/\A---\n(.+?)\n---\n/m) or abort "Нет заголовка: #{path}"
@@ -67,6 +75,7 @@ roles.each do |name, command|
 end
 
 actual.each do |path|
+  next if path == '.github/social-preview.png'
   text = File.read(path)
   abort "Локальные данные: #{path}" if text.match?(%r{/(?:home|Users)/[^/\s]+/|-----BEGIN (?:\w+ )?PRIVATE KEY-----})
   next unless path.end_with?('.md')

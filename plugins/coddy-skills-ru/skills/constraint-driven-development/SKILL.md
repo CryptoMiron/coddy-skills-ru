@@ -2,7 +2,7 @@
 name: constraint-driven-development
 description: Задать стандарты качества проекта, выбрать пороги, проверить CONSTRAINTS.md или найти ослабление проверок. Не для общего ревью или настройки CI.
 metadata:
-  version: "1.0.0-rc.2"
+  version: "1.0.0-rc.3"
 ---
 
 # Проверяемые требования к качеству

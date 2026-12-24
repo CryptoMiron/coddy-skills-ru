@@ -2,7 +2,7 @@
 name: git-workflow-and-versioning
 description: "Организовать изменения в Git: разделить коммиты, написать сообщение, разрешить конфликт, вести ветки, worktree и PR, выбрать версию, тег и changelog."
 metadata:
-  version: "1.0.0-rc.2"
+  version: "1.0.0-rc.3"
 ---
 
 # Работа с Git и версиями
