@@ -2,7 +2,7 @@
 name: api-and-interface-design
 description: "Спроектировать или изменить контракт API, GraphQL, модуля или props. Проверить совместимость, ошибки и безопасные повторы. Не вёрстка UI."
 metadata:
-  version: "1.0.0-rc.6"
+  version: "1.0.0-rc.7"
 ---
 
 # Проектирование API и интерфейсов

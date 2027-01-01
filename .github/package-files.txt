@@ -125,6 +125,8 @@ plugins/coddy-skills-ru/skills/using-agent-skills/references/coddy-skills-ru-age
 plugins/coddy-skills-ru/skills/using-agent-skills/references/coddy-skills-ru-agents/test-engineer.md
 plugins/coddy-skills-ru/skills/using-agent-skills/references/coddy-skills-ru-agents/web-performance-auditor.md
 plugins/coddy-skills-ru/skills/using-agent-skills/references/config/AGENTS.md.example
+plugins/coddy-skills-ru/skills/using-agent-skills/references/config/agents/coddy-docs.md
+plugins/coddy-skills-ru/skills/using-agent-skills/references/config/agents/plan.md
 plugins/coddy-skills-ru/skills/using-agent-skills/references/shared/definition-of-done.md
 plugins/coddy-skills-ru/skills/webperf/SKILL.md
 plugins/coddy-skills-ru/skills/webperf/references/LICENSE.txt

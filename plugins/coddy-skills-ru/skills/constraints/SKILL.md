@@ -2,7 +2,7 @@
 name: constraints
 description: Только по явной команде /constraints — настроить ограничения качества либо выполнить check, guard или ratchet.
 metadata:
-  version: "1.0.0-rc.6"
+  version: "1.0.0-rc.7"
 ---
 
 # Ограничения качества проекта

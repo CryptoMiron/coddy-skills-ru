@@ -2,7 +2,7 @@
 name: browser-testing-with-devtools
 description: "Проверить веб-интерфейс в браузере через Chrome DevTools MCP: воспроизвести сбой, изучить DOM, консоль, сеть, снимки и производительность."
 metadata:
-  version: "1.0.0-rc.6"
+  version: "1.0.0-rc.7"
 ---
 
 # Проверка веб-интерфейса в браузере
