@@ -1,5 +1,11 @@
 # История изменений
 
+## 1.0.0-rc.6 — методология Matt Pocock в writing-for-agents
+
+- `writing-for-agents` переработан вокруг принципов Matt Pocock: два бюджета (context load и cognitive load), указатели (ветки, ведущее слово вперёд), иерархия и progressive disclosure, критерии завершения, ведущие слова и отрицание, чистка (no-op, cache, sediment), решения о делении.
+- Механика Coddy вынесена в `references/coddy-mechanics.md`: `AGENTS.md` и `instructions.files`, правила по маске, хуки, субагенты и проверка.
+- `retro` загружает `writing-for-agents` в начале разбора, чтобы оценивать кандидатов по его определениям.
+
 ## 1.0.0-rc.5 — нативные механизмы Coddy в writing-for-agents
 
 - `writing-for-agents` описывает, где размещать правила в Coddy: `AGENTS.md` и `instructions.files`, правила по маске (`paths`/`globs`, `alwaysApply`), хуки и определения субагентов; добавлены приоритет правила над принуждением и границы доставки плагином.

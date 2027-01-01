@@ -130,3 +130,4 @@ plugins/coddy-skills-ru/skills/webperf/SKILL.md
 plugins/coddy-skills-ru/skills/webperf/references/LICENSE.txt
 plugins/coddy-skills-ru/skills/writing-for-agents/SKILL.md
 plugins/coddy-skills-ru/skills/writing-for-agents/references/LICENSE.txt
+plugins/coddy-skills-ru/skills/writing-for-agents/references/coddy-mechanics.md

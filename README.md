@@ -33,7 +33,7 @@
 
 ## Установка
 
-Проверено на **Coddy 1.5.0** под Linux с локальным Git-источником. Версия набора — `1.0.0-rc.5`.
+Проверено на **Coddy 1.5.0** под Linux с локальным Git-источником. Версия набора — `1.0.0-rc.6`.
 
 > [!WARNING]
 > **Перед установкой выполните `coddy plugin list`.** Coddy может заменить одноимённые навыки без запроса, включая собственные `/build` и `/review`. Обновление также перезаписывает локальные правки. Если имена пересекаются, сохраните свои каталоги вне путей поиска Coddy и сначала попробуйте набор в отдельном профиле. Английская и русская версии с одинаковыми именами не работают бок о бок в одном каталоге.
@@ -254,7 +254,7 @@ subagents:
 | [spec-driven-development](plugins/coddy-skills-ru/skills/spec-driven-development/SKILL.md) | Разработка по спецификации |
 | [test-driven-development](plugins/coddy-skills-ru/skills/test-driven-development/SKILL.md) | Разработка через тесты |
 | [using-agent-skills](plugins/coddy-skills-ru/skills/using-agent-skills/SKILL.md) | Выбор и применение навыков |
-| [writing-for-agents](plugins/coddy-skills-ru/skills/writing-for-agents/SKILL.md) | Инструкции для агентов |
+| [writing-for-agents](plugins/coddy-skills-ru/skills/writing-for-agents/SKILL.md) | Документы для агента |
 
 ## Обновление
 
