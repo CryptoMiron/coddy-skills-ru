@@ -2,7 +2,7 @@
 name: shipping-and-launch
 description: "Подготовить выпуск, проверить готовность к production, спланировать откат или оценить следующий шаг rollout. Без деплоя и автозапуска /ship."
 metadata:
-  version: "1.0.0-rc.7"
+  version: "1.0.0-rc.8"
 ---
 
 # Подготовка выпуска и управление rollout

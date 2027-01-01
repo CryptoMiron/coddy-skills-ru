@@ -1,5 +1,13 @@
 # История изменений
 
+## 1.0.0-rc.8 — пересборка навыков по writing-for-agents
+
+- 21 навык и команда `/review` пересобраны по методологии `writing-for-agents`: полномочия собраны в раздел до шагов, добавлены таблица веток и критерии завершения, условная справка вынесена в конец файла за указатели «когда → что открыть → какое решение принять». Сняты дубли, no-op, экспозиционные строки и отрицания-рамки; жёсткие guardrail'ы и границы полномочий сохранены.
+- Подробности переехали в справочники: `constraint-driven-development` — таблицы порогов и инструментов в `references/floor-guard.md`, `security-and-hardening` — приёмы защиты, схема и команды в `references/hardening-patterns.md`.
+- Уточнены `description` у `context-engineering`, `deprecation-and-migration` и `documentation-and-adrs`; у `context-engineering` заголовок стал «Контекст агента».
+- Не пересобирались: `observability-and-instrumentation`, `performance-optimization`, `planning-and-task-breakdown`, `shipping-and-launch`, `using-agent-skills`, собственные навыки `adapt-skill`, `retro`, `writing-for-agents` и девять команд-обёрток.
+- Реестр дополнен связями `depends_on` для трёх новых указателей на соседние навыки; поведение в чистых сессиях не проверялось.
+
 ## 1.0.0-rc.7 — иерархия и указатели в рекомендуемом профиле
 
 - Рекомендуемый профиль сокращён с 53 до 43 строк: правила собраны по смыслу, повторы сняты. Выбор навыков, запись результата выбора, `set -o pipefail`, `exit_code` фоновых задач и рекомендуемый вариант решения остались в профиле.

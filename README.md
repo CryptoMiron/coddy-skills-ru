@@ -33,7 +33,7 @@
 
 ## Установка
 
-Проверено на **Coddy 1.5.0** под Linux с локальным Git-источником. Версия набора — `1.0.0-rc.7`.
+Проверено на **Coddy 1.5.0** под Linux с локальным Git-источником. Версия набора — `1.0.0-rc.8`.
 
 > [!WARNING]
 > **Перед установкой выполните `coddy plugin list`.** Coddy может заменить одноимённые навыки без запроса, включая собственные `/build` и `/review`. Обновление также перезаписывает локальные правки. Если имена пересекаются, сохраните свои каталоги вне путей поиска Coddy и сначала попробуйте набор в отдельном профиле. Английская и русская версии с одинаковыми именами не работают бок о бок в одном каталоге.
@@ -224,7 +224,7 @@ subagents:
 | [code-review-and-quality](plugins/coddy-skills-ru/skills/code-review-and-quality/SKILL.md) | Ревью кода и качества изменений |
 | [code-simplification](plugins/coddy-skills-ru/skills/code-simplification/SKILL.md) | Упрощение кода |
 | [constraint-driven-development](plugins/coddy-skills-ru/skills/constraint-driven-development/SKILL.md) | Проверяемые требования к качеству |
-| [context-engineering](plugins/coddy-skills-ru/skills/context-engineering/SKILL.md) | Управление контекстом агента |
+| [context-engineering](plugins/coddy-skills-ru/skills/context-engineering/SKILL.md) | Контекст агента |
 | [debugging-and-error-recovery](plugins/coddy-skills-ru/skills/debugging-and-error-recovery/SKILL.md) | Диагностика ошибок и восстановление работы |
 | [deprecation-and-migration](plugins/coddy-skills-ru/skills/deprecation-and-migration/SKILL.md) | Вывод из эксплуатации и миграция |
 | [documentation-and-adrs](plugins/coddy-skills-ru/skills/documentation-and-adrs/SKILL.md) | Документация и архитектурные решения |

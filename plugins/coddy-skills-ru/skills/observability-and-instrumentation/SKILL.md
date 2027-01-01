@@ -2,7 +2,7 @@
 name: observability-and-instrumentation
 description: "Добавить структурированные логи, метрики, трассировку и оповещения для production. Не для разбора текущего сбоя или оптимизации."
 metadata:
-  version: "1.0.0-rc.7"
+  version: "1.0.0-rc.8"
 ---
 
 # Наблюдаемость и инструментирование
