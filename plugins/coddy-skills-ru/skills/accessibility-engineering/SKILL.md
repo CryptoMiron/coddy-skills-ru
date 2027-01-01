@@ -2,7 +2,7 @@
 name: accessibility-engineering
 description: "Проверить доступность готового UI по WCAG 2.2 AA, разобрать axe или pa11y, по поручению исправить нарушение. Не создание нового UI."
 metadata:
-  version: "1.0.0-rc.4"
+  version: "1.0.0-rc.5"
 ---
 
 # Аудит доступности интерфейса

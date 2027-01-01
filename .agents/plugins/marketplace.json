@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "coddy-skills-ru",
-      "version": "1.0.0-rc.4",
+      "version": "1.0.0-rc.5",
       "source": "./plugins/coddy-skills-ru",
       "description": "29 навыков, 10 команд, 5 субагентов и профиль инструкций для Coddy на русском языке"
     }
