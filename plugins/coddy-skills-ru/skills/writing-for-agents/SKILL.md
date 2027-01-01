@@ -2,7 +2,7 @@
 name: writing-for-agents
 description: Создание, правка и аудит инструкций для агентов — SKILL.md, AGENTS.md, CLAUDE.md, правила Coddy и справочники для агентов.
 metadata:
-  version: "1.0.0-rc.3"
+  version: "1.0.0-rc.4"
 ---
 
 # Инструкции для агентов
